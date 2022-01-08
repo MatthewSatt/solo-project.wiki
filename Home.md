@@ -19,20 +19,23 @@
 | :---------- | :-------: | -----------: |
 | id          |  integer  | PK, Not null |
 | userId      |  integer  | FK  Not null |
-| address     |  varchar  | PK, Not null |
-| city        |  integer  | PK, Not null |
-| state       |  integer  | PK, Not null |
-| latitude    |  decimal  | PK, Not null |
-| longitude   |  decimal  | Not null |
-| name        |  description  |         Not null |
-| hashedPassword |  varchar  |         Not null |
+| address     |  varchar  |     Not null |
+| city        |  integer  |     Not null |
+| state       |  integer  |     Not null |
+| latitude    |  decimal  |     Not null |
+| longitude   |  decimal  | Not null     |
+| name        |  varchar  | Not null     |
+| description |  varchar(255)  |  Not null    |
+| price       |  varchar  |  Not null    |
+| creatdeAt   |  varchar  |     Not null |
+| updatedAt   |  varchar  |     Not null |
 
-## Tasks
+## Images
 
 | Column Name | Data Type |  Constraints |
 | :---------- | :-------: | -----------: |
-| id          |  integer  | PK, Not null |
-| description |  varchar  |     Not null |
-| listId      |  integer  | FK, Not null |
-| userId      |  integer  | FK, Not null |
-| dueAt       | timestamp |              |
+| id          | integer.  | PK not null  |
+| rentalId    |  integer  | Fk, Not null |
+| url         |  varchar  |     Not null |
+| creatdeAt      | varchar|     Not null |
+| updatedAt      | varchar|     Not null |
