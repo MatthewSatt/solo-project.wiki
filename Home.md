@@ -11,7 +11,7 @@
 | creatdeAt      |  varchar  |         Not null |
 | updatedAt      |  varchar  |         Not null |
 
-## Rentals
+## notebook
 
 ---
 
@@ -19,23 +19,18 @@
 | :---------- | :-------: | -----------: |
 | id          |  integer  | PK, Not null |
 | userId      |  integer  | FK  Not null |
-| address     |  varchar  |     Not null |
-| city        |  integer  |     Not null |
-| state       |  integer  |     Not null |
-| latitude    |  decimal  |     Not null |
-| longitude   |  decimal  | Not null     |
-| name        |  varchar  | Not null     |
-| description |  varchar(255)  |  Not null    |
-| price       |  varchar  |  Not null    |
-| creatdeAt   |  varchar  |     Not null |
-| updatedAt   |  varchar  |     Not null |
+| title       |  varchar  |     Not null |
+| createdeAt   | timestamp  |     Not null |
+| updatedAt   |  timestamp  |     Not null |
 
-## Images
+## notes
 
 | Column Name | Data Type |  Constraints |
 | :---------- | :-------: | -----------: |
-| id          | integer.  | PK not null  |
-| rentalId    |  integer  | Fk, Not null |
-| url         |  varchar  |     Not null |
-| creatdeAt      | varchar|     Not null |
+| id          | integer   | PK not null  |
+| userId      |  integer  | Fk, Not null |
+| notebookId  |  integer  | Fk, Not null |
+| title       |  varchar  |     Not null |
+| content     |  varchar  |     Not null |
+| createdAt      | varchar|     Not null |
 | updatedAt      | varchar|     Not null |
